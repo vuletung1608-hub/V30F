@@ -19,8 +19,8 @@ device = torch.device("cpu")
 # ==========================================
 # ⚙️ CẤU HÌNH BOT TELEGRAM
 # ==========================================
-TELEGRAM_BOT_TOKEN = "8678812016:AAHqIVDkv2sRDaE4uWz9R-1bXK5mee-i5qg"
-TELEGRAM_CHAT_ID = "1511409272"
+TELEGRAM_BOT_TOKEN = ""
+TELEGRAM_CHAT_ID = ""
 
 def send_telegram_message(message):
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
