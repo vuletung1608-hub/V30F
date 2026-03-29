@@ -168,7 +168,7 @@ if __name__ == "__main__":
         end_date="2026-03-01", 
         source='VCI', 
         base_threshold=200000000000, 
-        api_key="vnstock_48a8bef26d65f2b4e34f8a07755ec203"
+        api_key=""
     )
     
     if not final_data.empty:
